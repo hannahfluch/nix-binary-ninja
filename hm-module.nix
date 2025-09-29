@@ -9,7 +9,7 @@ in
   ];
 
   config = lib.mkIf cfg.enable {
-    nixpkgs.overlays = [ self.overlays.default ];
+    # nixpkgs.overlays = [ self.overlays.default ]; => problematic if `useGlobalPkgs` is used
     home.packages = [ cfg.package ];
   };
 }
