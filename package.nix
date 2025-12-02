@@ -103,6 +103,7 @@ stdenv.mkDerivation {
       -not -name 'liblldb.so.*' \
       -not -name 'libshiboken6.abi*.so.*' \
       -not -name 'libpyside6.abi*.so.*' \
+      -not -name 'libQt6WaylandEglClientHwIntegration.so.*' \
       -delete
     cp ${desktopIcon} $out/share/pixmaps/binaryninja.png
     chmod +x $out/opt/binaryninja/binaryninja
